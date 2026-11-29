@@ -55,7 +55,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <p><strong>Real-time mule ring detection.</strong><br/>
       Three-tier payment platform using GraphSAGE neural networks to flag suspicious transaction topologies.</p>
       <sub>PYTHON · PYTORCH GEOMETRIC · FASTAPI · REACT</sub><br/>
-      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+      <a href="https://github.com/KVRatan/CipherPay">↗ ENTER THE REPO</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KVRatan">
