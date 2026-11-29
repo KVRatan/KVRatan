@@ -153,23 +153,14 @@ off_duty:
 
 ### `// 05. OPEN_CHANNEL`
 
-<!-- <a href="mailto:ratand1864@gmail.com">
-  <img src="https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a> -->
-[![Email](https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white)](mailto:ratand1864@gmail.com?subject=Collaboration%20%2F%20Project%20Inquiry)
-<a href="https://github.com/KVRatan">
-  <img src="https://img.shields.io/badge/FOLLOW_LOGS-GITHUB-f59e0b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/kv-ratan-3415832a9/">
-  <img src="https://img.shields.io/badge/CONNECT_ON-LINKEDIN-38bdf8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+[![Email](https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ratand1864@gmail.com)
+[![GitHub](https://img.shields.io/badge/FOLLOW_LOGS-GITHUB-f59e0b?style=flat-square&logo=github&logoColor=white)](https://github.com/KVRatan)
+[![LinkedIn](https://img.shields.io/badge/CONNECT_ON-LINKEDIN-38bdf8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kv-ratan-3415832a9/)
 
-<br/><br/>
+<div align="center">
 
-<!-- EXPANDED TELEMETRY & CHAI FOOTER -->
 <img src="./assets/footer.svg" alt="Telemetry Footer" width="100%" />
 
-<!-- BOTTOM WAVE FOOTER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:090d16&height=90&section=footer" width="100%" />
 
 </div>
