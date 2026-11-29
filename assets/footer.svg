@@ -1,1 +1,33 @@
+<svg width="1200" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.65" />
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
 
+  <rect width="1200" height="200" rx="20" fill="#111622" />
+
+  
+  <path d="M 0 130 Q 300 40 600 110 T 1200 80" stroke="url(#waveGrad)" stroke-width="4" fill="none" />
+  <path d="M 0 150 Q 350 90 700 140 T 1200 110" stroke="url(#waveGrad)" stroke-width="2" stroke-opacity="0.5" fill="none" />
+
+  
+  <circle cx="90" cy="44" r="3" fill="#c084fc" />
+  <circle cx="240" cy="70" r="2.5" fill="#38bdf8" />
+  <circle cx="420" cy="36" r="2" fill="#f472b6" />
+  <circle cx="780" cy="40" r="3" fill="#c084fc" />
+  <circle cx="980" cy="68" r="2.5" fill="#f472b6" />
+  <circle cx="1110" cy="48" r="2" fill="#38bdf8" />
+
+  
+  <text x="600" y="64" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="13" letter-spacing="5">SIGNAL TERMINATED // 12.9716° N, 77.5946° E</text>
+  <text x="600" y="114" text-anchor="middle" fill="url(#titleGrad)" font-family="system-ui, sans-serif" font-size="32" font-weight="900" letter-spacing="3">BUILT IN THE DARK. DEPLOYED TO THE WILD.</text>
+  <text x="600" y="152" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="13" letter-spacing="3">BREAK THINGS  ·  FIX FASTER  ·  LEAVE GOOD DOCS</text>
+</svg>
