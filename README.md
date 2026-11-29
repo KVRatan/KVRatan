@@ -32,7 +32,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 | :---: | :---: | :---: |
 | **CipherPay** & **MediScribe AI** | Graph Neural Networks | Interesting problems |
 | Distributed backend & SQL internals | Zero-knowledge proofs (zkTLS) | Hackathon sprints |
-| Clean, zero-boilerplate systems | Interactive developer tooling | Building with good people |
+| Clean, zero-boilerplate systems | Voice-first web interfaces | Building with good people |
 
 </div>
 
@@ -69,17 +69,39 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KVRatan">
+        <img src="./assets/card-sqlquest.svg" alt="SQL Riddle Quest" width="100%" />
+      </a>
+      <h4>03 / SQL Riddle Quest 🧩</h4>
+      <p><strong>Gamified SQL mastery.</strong><br/>
+      Interactive query arena with in-memory SQLite execution, SHA-256 answer verification, and XP leaderboards.</p>
+      <sub>REACT · MONACO · NODE.JS · PRISMA · POSTGRESQL</sub><br/>
+      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KVRatan">
+        <img src="./assets/card-bizboost.svg" alt="BizBoost" width="100%" />
+      </a>
+      <h4>04 / BizBoost 🚀</h4>
+      <p><strong>Campus startup &amp; deal-flow hub.</strong><br/>
+      Role-based platform connecting student founders, technical builders, mentors, and investors with skill matching and live milestone feeds.</p>
+      <sub>MONGODB · EXPRESS · REACT · NODE.JS</sub><br/>
+      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" align="center" valign="top">
       <table width="50%">
         <tr>
           <td valign="top">
             <a href="https://github.com/KVRatan">
-              <img src="./assets/card-sqlquest.svg" alt="SQL Riddle Quest" width="100%" />
+              <img src="./assets/card-sagesync.svg" alt="SageSync" width="100%" />
             </a>
-            <h4>03 / SQL Riddle Quest 🧩</h4>
-            <p><strong>Gamified SQL mastery.</strong><br/>
-            Interactive query arena with in-memory SQLite execution, SHA-256 answer verification, and XP leaderboards.</p>
-            <sub>REACT · MONACO · NODE.JS · PRISMA · POSTGRESQL</sub><br/>
+            <h4>05 / SageSync 🎙️</h4>
+            <p><strong>Voice-assisted academic resource hub.</strong><br/>
+            College-scoped notes and question paper repository with wake-word ("Sage") hands-free navigation, ratings, and reputation scoring.</p>
+            <sub>FASTAPI · MONGODB · JWT · WEB SPEECH API</sub><br/>
             <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
           </td>
         </tr>
@@ -140,6 +162,6 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 
 <img src="./assets/footer.svg" alt="End of Transmission" width="100%" />
 
-<sub>compiled with strong filter coffee, clean commits & zero boilerplate.</sub>
+<sub>compiled with strong filter coffee, clean commits &amp; zero boilerplate.</sub>
 
 </div>
