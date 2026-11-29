@@ -1,19 +1,17 @@
 <div align="center">
 
-  <!-- HERO BANNER (Replace src with your custom Figma/SVG banner in ./assets/hero.svg) -->
   <img src="./assets/hero.svg" alt="KV Ratan Hero Banner" width="100%" />
 
   <br/>
 
-  <!-- TYPING ANIMATION -->
   <a href="https://github.com/KVRatan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E879F9&center=true&vCenter=true&width=600&lines=I+build+full-stack+%26+AI+systems+that+solve+real+problems.;MCA+Student+%40+Mount+Carmel+College%2C+Bengaluru." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E879F9&center=true&vCenter=true&width=850&lines=I+build+full-stack+%26+AI+systems+for+real-world+impact.;MCA+Student+%40+Mount+Carmel+College%2C+Bengaluru." alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- STATUS & VISITOR BADGES -->
   <img src="https://komarev.com/ghpvc/?username=KVRatan&label=CURIOUS+VISITORS&color=8b5cf6&style=for-the-badge" alt="Visitor Count" />
+  <img src="https://img.shields.io/badge/BUILDER_SQUAD-MCA_PLACEMENT_COORD-ec4899?style=for-the-badge&logo=github&logoColor=white" alt="Role" />
   <img src="https://img.shields.io/badge/TRANSMITTING_FROM-BENGALURU%2C_IN-06b6d4?style=for-the-badge" alt="Location" />
 
 </div>
@@ -34,7 +32,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 | :---: | :---: | :---: |
 | **CipherPay** & **MediScribe AI** | Graph Neural Networks | Interesting problems |
 | Distributed backend & SQL internals | Zero-knowledge proofs (zkTLS) | Hackathon sprints |
-| Clean, zero-boilerplate systems | 3D parametric web tools | Building with good people |
+| Clean, zero-boilerplate systems | Interactive developer tooling | Building with good people |
 
 </div>
 
@@ -71,25 +69,21 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KVRatan">
-        <img src="./assets/card-sqlquest.svg" alt="SQL Riddle Quest" width="100%" />
-      </a>
-      <h4>03 / SQL Riddle Quest 🧩</h4>
-      <p><strong>Gamified SQL mastery.</strong><br/>
-      Interactive query arena with in-memory SQLite execution, SHA-256 answer verification, and XP leaderboards.</p>
-      <sub>REACT · MONACO · NODE.JS · PRISMA · POSTGRESQL</sub><br/>
-      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/KVRatan">
-        <img src="./assets/card-carmelatelier.svg" alt="Carmel Atelier" width="100%" />
-      </a>
-      <h4>04 / Carmel Atelier ✂️</h4>
-      <p><strong>Browser-based 3D fashion CAD.</strong><br/>
-      Open-source parametric garment tracing with OpenCV and real-time 3D mannequin fitting.</p>
-      <sub>REACT · THREE.JS · OPENCV</sub><br/>
-      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+    <td colspan="2" align="center" valign="top">
+      <table width="50%">
+        <tr>
+          <td valign="top">
+            <a href="https://github.com/KVRatan">
+              <img src="./assets/card-sqlquest.svg" alt="SQL Riddle Quest" width="100%" />
+            </a>
+            <h4>03 / SQL Riddle Quest 🧩</h4>
+            <p><strong>Gamified SQL mastery.</strong><br/>
+            Interactive query arena with in-memory SQLite execution, SHA-256 answer verification, and XP leaderboards.</p>
+            <sub>REACT · MONACO · NODE.JS · PRISMA · POSTGRESQL</sub><br/>
+            <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
@@ -109,6 +103,20 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 | :---: | :--- |
 | 🔐 | **Smart India Hackathon 2026** — *Cipher Nexus*: Zero-knowledge decentralized identity verification using zkTLS & Groth16 |
 | 🌾 | **Jain University National Hackathon** — *AgriAI*: LSTM crop price forecasting and cooperative farmer marketplace |
+| 🏛️ | **Mount Carmel College (MCUSDU)** — Built the Student Development Unit portal for research & startup proposals |
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+### ✦ WHEN I'M NOT STARING AT A TERMINAL ✦
+
+🎤 Singing &nbsp;✦&nbsp; 🍳 Cooking &nbsp;✦&nbsp; 🧭 Exploring & Adventure<br/>
+🌱 Environmental Volunteering &nbsp;✦&nbsp; 🎬 Video Editing & Posters &nbsp;✦&nbsp; 🏎️ Formula 1
 
 </div>
 
@@ -121,7 +129,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 ### ✦ BEFORE YOU SCROLL INTO THE VOID ✦
 *Got an interesting problem? A weird idea? A collaboration pitch?*
 
-<a href="mailto:your-email@example.com">
+<a href="mailto:kvratan@example.com">
   <img src="https://img.shields.io/badge/COME_SAY_HI-EMAIL_ME-ec4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/KVRatan">
@@ -130,7 +138,6 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 
 <br/><br/>
 
-<!-- FOOTER BANNER (Replace src with ./assets/footer.svg) -->
 <img src="./assets/footer.svg" alt="End of Transmission" width="100%" />
 
 <sub>made with curiosity, questionable sleep hours & an unreasonable number of tabs open.</sub>
