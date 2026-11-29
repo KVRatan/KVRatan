@@ -48,7 +48,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/KVRatan">
+      <a href="https://github.com/KVRatan/CipherPay">
         <img src="./assets/card-cipherpay.svg" alt="CipherPay" width="100%" />
       </a>
       <h4>01 / CipherPay 🛡️</h4>
@@ -58,7 +58,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <a href="https://github.com/KVRatan/CipherPay">↗ ENTER THE REPO</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KVRatan">
+      <a href="https://github.com/KVRatan/MediScribeAI">
         <img src="./assets/card-mediscribe.svg" alt="MediScribe AI" width="100%" />
       </a>
       <h4>02 / MediScribe AI 🩺</h4>
@@ -70,7 +70,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/KVRatan">
+      <a href="https://github.com/KVRatan/SQL_Riddle_Quest">
         <img src="./assets/card-sqlquest.svg" alt="SQL Riddle Quest" width="100%" />
       </a>
       <h4>03 / SQL Riddle Quest 🧩</h4>
@@ -80,14 +80,14 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <a href="https://github.com/KVRatan/SQL_Riddle_Quest">↗ ENTER THE REPO</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/KVRatan">
+      <a href="https://github.com/KVRatan/BizBoost">
         <img src="./assets/card-bizboost.svg" alt="BizBoost" width="100%" />
       </a>
       <h4>04 / BizBoost 🚀</h4>
       <p><strong>Campus startup &amp; deal-flow hub.</strong><br/>
       Role-based platform connecting student founders, technical builders, mentors, and investors with skill matching and live milestone feeds.</p>
       <sub>MONGODB · EXPRESS · REACT · NODE.JS</sub><br/>
-      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+      <a href="https://github.com/KVRatan/BizBoost">↗ ENTER THE REPO</a>
     </td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <table width="50%">
         <tr>
           <td valign="top">
-            <a href="https://github.com/KVRatan/BizBoost">
+            <a href="https://github.com/KVRatan/SageSync">
               <img src="./assets/card-sagesync.svg" alt="SageSync" width="100%" />
             </a>
             <h4>05 / SageSync 🎙️</h4>
