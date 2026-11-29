@@ -65,7 +65,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <p><strong>Handwritten prescriptions, decoded.</strong><br/>
       Multimodal medical transcription web app that extracts and verifies pharmaceutical entries using Gemini Vision.</p>
       <sub>FASTAPI · GEMINI VISION · HTML/JS</sub><br/>
-      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+      <a href="https://github.com/KVRatan/MediScribeAI">↗ ENTER THE REPO</a>
     </td>
   </tr>
   <tr>
@@ -77,7 +77,7 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <p><strong>Gamified SQL mastery.</strong><br/>
       Interactive query arena with in-memory SQLite execution, SHA-256 answer verification, and XP leaderboards.</p>
       <sub>REACT · MONACO · NODE.JS · PRISMA · POSTGRESQL</sub><br/>
-      <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+      <a href="https://github.com/KVRatan/SQL_Riddle_Quest">↗ ENTER THE REPO</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KVRatan">
@@ -95,14 +95,14 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
       <table width="50%">
         <tr>
           <td valign="top">
-            <a href="https://github.com/KVRatan">
+            <a href="https://github.com/KVRatan/BizBoost">
               <img src="./assets/card-sagesync.svg" alt="SageSync" width="100%" />
             </a>
             <h4>05 / SageSync 🎙️</h4>
             <p><strong>Voice-assisted academic resource hub.</strong><br/>
             College-scoped notes and question paper repository with wake-word ("Sage") hands-free navigation, ratings, and reputation scoring.</p>
             <sub>FASTAPI · MONGODB · JWT · WEB SPEECH API</sub><br/>
-            <a href="https://github.com/KVRatan">↗ ENTER THE REPO</a>
+            <a href="https://github.com/KVRatan/SageSync">↗ ENTER THE REPO</a>
           </td>
         </tr>
       </table>
