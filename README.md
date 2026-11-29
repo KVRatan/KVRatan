@@ -140,6 +140,6 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
 
 <img src="./assets/footer.svg" alt="End of Transmission" width="100%" />
 
-<sub>made with curiosity, questionable sleep hours & an unreasonable number of tabs open.</sub>
+<sub>compiled with strong filter coffee, clean commits & zero boilerplate.</sub>
 
 </div>
