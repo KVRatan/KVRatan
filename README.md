@@ -137,13 +137,14 @@ off_duty:
 | SIGNAL | MISSION / SIDE QUEST |
 | :---: | :--- |
 | 🔐 | **Smart India Hackathon 2026** — *Cipher Nexus*: Zero-knowledge decentralized identity verification using zkTLS &amp; Groth16 |
+| 🏛️ | **Mount Carmel College (MCUSDU)** — Built the Student Development Unit portal for research &amp; startup proposals |
 | 🌾 | **Jain University National Hackathon** — *AgriAI*: LSTM crop price forecasting and cooperative farmer marketplace |
+| 🛡️ | **eMudhra Hackathon 2026** — Represented Mount Carmel College on a technology-for-impact problem |
 | 🥇 | **Mirror of Erised 2026** — 1st Prize · AI-powered ideation and building challenge |
 | 🥉 | **Syntaxia 2026, St. Joseph's University** — 3rd Prize in IT Quiz · Also competed in SQL Riddle Quest, Coding &amp; Debugging, and CTF |
-| 🛡️ | **eMudhra Hackathon 2026** — Represented Mount Carmel College on a technology-for-impact problem |
 | 📚 | **Yugastr IT Hackathon** — Built a one-stop platform for sharing and finding academic notes |
 | 💻 | **Shells 2026, Kristu Jayanti University** — Competed in Coding &amp; Debugging |
-| 🏛️ | **Mount Carmel College (MCUSDU)** — Built the Student Development Unit portal for research &amp; startup proposals |
+
 
 </div>
 
