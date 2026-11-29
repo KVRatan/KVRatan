@@ -156,7 +156,7 @@ off_duty:
 <!-- <a href="mailto:ratand1864@gmail.com">
   <img src="https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a> -->
-[![Email](https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ratand1864@gmail.com)
+[![Email](https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white)](mailto:ratand1864@gmail.com?subject=Collaboration%20%2F%20Project%20Inquiry)
 <a href="https://github.com/KVRatan">
   <img src="https://img.shields.io/badge/FOLLOW_LOGS-GITHUB-f59e0b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
