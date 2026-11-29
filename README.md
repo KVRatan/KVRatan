@@ -153,7 +153,7 @@ off_duty:
 
 ### `// 05. OPEN_CHANNEL`
 
-<a href="mailto:ratand1864@gmail.com">
+<a href="ratand1864@gmail.com">
   <img src="https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/KVRatan">
