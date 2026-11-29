@@ -153,11 +153,14 @@ off_duty:
 
 ### `// 05. OPEN_CHANNEL`
 
-<a href="mailto:kvratan@example.com">
+<a href="mailto:ratand1864@gmail.com">
   <img src="https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/KVRatan">
   <img src="https://img.shields.io/badge/FOLLOW_LOGS-GITHUB-f59e0b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/kv-ratan-3415832a9/">
+  <img src="https://img.shields.io/badge/CONNECT_ON-LINKEDIN-38bdf8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <br/><br/>
