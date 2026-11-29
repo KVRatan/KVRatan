@@ -91,21 +91,15 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <table width="50%">
-        <tr>
-          <td valign="top">
-            <a href="https://github.com/KVRatan/SageSync">
-              <img src="./assets/card-sagesync.svg" alt="SageSync" width="100%" />
-            </a>
-            <h4>05 / SageSync 🎙️</h4>
-            <p><strong>Voice-assisted academic resource hub.</strong><br/>
-            College-scoped notes and question paper repository with wake-word ("Sage") hands-free navigation, ratings, and reputation scoring.</p>
-            <sub>FASTAPI · MONGODB · JWT · WEB SPEECH API</sub><br/>
-            <a href="https://github.com/KVRatan/SageSync">↗ ENTER THE REPO</a>
-          </td>
-        </tr>
-      </table>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KVRatan/SageSync">
+        <img src="./assets/card-sagesync.svg" alt="SageSync" width="100%" />
+      </a>
+      <h4>05 / SageSync 🎙️</h4>
+      <p><strong>Voice-assisted academic resource hub.</strong><br/>
+      College-scoped notes and question paper repository with wake-word ("Sage") hands-free navigation, ratings, and reputation scoring.</p>
+      <sub>FASTAPI · MONGODB · JWT · WEB SPEECH API</sub><br/>
+      <a href="https://github.com/KVRatan/SageSync">↗ ENTER THE REPO</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/KVRatan/CampusAI">
