@@ -153,9 +153,10 @@ off_duty:
 
 ### `// 05. OPEN_CHANNEL`
 
-<a href="ratand1864@gmail.com">
+<!-- <a href="mailto:ratand1864@gmail.com">
   <img src="https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
+</a> -->
+[![Email](https://img.shields.io/badge/PING_VIA-EMAIL-10b981?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ratand1864@gmail.com)
 <a href="https://github.com/KVRatan">
   <img src="https://img.shields.io/badge/FOLLOW_LOGS-GITHUB-f59e0b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
