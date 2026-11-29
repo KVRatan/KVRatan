@@ -1,33 +1,73 @@
-<svg width="1200" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.65" />
+    <radialGradient id="footerGlow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#f59e0b" />
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#c084fc" />
-      <stop offset="100%" stop-color="#f472b6" />
-    </linearGradient>
+    <pattern id="footerDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" />
+    </pattern>
   </defs>
 
-  <rect width="1200" height="200" rx="20" fill="#111622" />
+  
+  <rect width="1200" height="600" rx="16" fill="#090d16" stroke="#1e293b" stroke-width="1.5" />
+  <rect width="1200" height="600" rx="16" fill="url(#footerDots)" />
+  <ellipse cx="600" cy="300" rx="520" ry="240" fill="url(#footerGlow)" />
 
   
-  <path d="M 0 130 Q 300 40 600 110 T 1200 80" stroke="url(#waveGrad)" stroke-width="4" fill="none" />
-  <path d="M 0 150 Q 350 90 700 140 T 1200 110" stroke="url(#waveGrad)" stroke-width="2" stroke-opacity="0.5" fill="none" />
+  <circle cx="48" cy="40" r="5" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="66" y="44" fill="#10b981" font-family="monospace" font-size="13" font-weight="700" letter-spacing="3">EOF // CONNECTION CLOSED GRACEFULLY</text>
+  <text x="1152" y="44" text-anchor="end" fill="#64748b" font-family="monospace" font-size="12" letter-spacing="2">BENGALURU · 12.9716 N, 77.5946 E</text>
+  <line x1="44" y1="64" x2="1156" y2="64" stroke="#1e293b" stroke-width="1" />
 
   
-  <circle cx="90" cy="44" r="3" fill="#c084fc" />
-  <circle cx="240" cy="70" r="2.5" fill="#38bdf8" />
-  <circle cx="420" cy="36" r="2" fill="#f472b6" />
-  <circle cx="780" cy="40" r="3" fill="#c084fc" />
-  <circle cx="980" cy="68" r="2.5" fill="#f472b6" />
-  <circle cx="1110" cy="48" r="2" fill="#38bdf8" />
+  <text x="600" y="128" text-anchor="middle" fill="url(#footerGrad)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="900" letter-spacing="3">BUILT IN THE DARK. DEPLOYED TO THE WILD.</text>
+  <text x="600" y="166" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="16" letter-spacing="0.5">From coastal country side to Bengaluru terminal logs — shipping resilient backends, graph intelligence, and clean code.</text>
+  <text x="600" y="194" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="13" letter-spacing="2">NO BLOAT · NO BLACK-BOX MAGIC · JUST DETERMINISTIC SYSTEMS THAT WORK</text>
 
   
-  <text x="600" y="64" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="13" letter-spacing="5">SIGNAL TERMINATED // 12.9716° N, 77.5946° E</text>
-  <text x="600" y="114" text-anchor="middle" fill="url(#titleGrad)" font-family="system-ui, sans-serif" font-size="32" font-weight="900" letter-spacing="3">BUILT IN THE DARK. DEPLOYED TO THE WILD.</text>
-  <text x="600" y="152" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="13" letter-spacing="3">BREAK THINGS  ·  FIX FASTER  ·  LEAVE GOOD DOCS</text>
+  <g transform="translate(56, 232)">
+    
+    <rect width="340" height="148" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+    <text x="20" y="30" fill="#10b981" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">[01] ENGINEERING_ETHOS</text>
+    <text x="20" y="60" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Inspect every layer down to the query</text>
+    <text x="20" y="82" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">plan, packet trace, and tensor shape.</text>
+    <text x="20" y="118" fill="#64748b" font-family="monospace" font-size="11">STATUS: ZERO_BOILERPLATE</text>
+
+    
+    <g transform="translate(374, 0)">
+      <rect width="340" height="148" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+      <text x="20" y="30" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">[02] CURRENT_COORDINATES</text>
+      <text x="20" y="60" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">MCA Candidate @ Mount Carmel College</text>
+      <text x="20" y="82" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Student Placement Coordinator · Bengaluru</text>
+      <text x="20" y="118" fill="#64748b" font-family="monospace" font-size="11">TIMEZONE: IST (UTC +05:30)</text>
+    </g>
+
+    
+    <g transform="translate(748, 0)">
+      <rect width="340" height="148" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+      <text x="20" y="30" fill="#f59e0b" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">[03] OPEN_COLLABORATION</text>
+      <text x="20" y="60" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Up for full-stack architecture, AI/ML</text>
+      <text x="20" y="82" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">research sprints, and hackathon builds.</text>
+      <text x="20" y="118" fill="#64748b" font-family="monospace" font-size="11">PING: ALWAYS_LISTENING</text>
+    </g>
+  </g>
+
+  
+  <polyline points="0,446 410,446 438,414 462,478 488,396 514,464 538,446 662,446 686,422 708,468 732,410 756,446 1200,446" stroke="url(#footerGrad)" stroke-width="3" fill="none">
+    <animate attributeName="stroke-opacity" values="0.95;0.35;0.95" dur="3.2s" repeatCount="indefinite" />
+  </polyline>
+
+  
+  <line x1="44" y1="514" x2="1156" y2="514" stroke="#1e293b" stroke-width="1" />
+  <text x="600" y="546" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="3">COMPILED WITH CHAI  ·  CLEAN COMMITS  ·  ZERO BOILERPLATE</text>
+  <text x="600" y="572" text-anchor="middle" fill="#64748b" font-family="monospace" font-size="11" letter-spacing="2">THANK YOU FOR STOPPING BY // END OF LOG</text>
 </svg>
