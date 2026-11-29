@@ -107,6 +107,16 @@ I'm **KV Ratan** — a developer drawn to the overlap between **full-stack engin
         </tr>
       </table>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KVRatan/CampusAI">
+        <img src="./assets/card-campusai.svg" alt="CampusAI" width="100%" />
+      </a>
+      <h4>06 / CampusAI 🎓</h4>
+      <p><strong>AI-driven college management system.</strong><br/>
+      Centralized platform with role-based access streamlining academic operations, student records, faculty workflows, and admin tasks.</p>
+      <sub>MONGODB · EXPRESS · REACT · NODE.JS</sub><br/>
+      <a href="https://github.com/KVRatan/CampusAI">↗ ENTER THE REPO</a>
+    </td>
   </tr>
 </table>
 
